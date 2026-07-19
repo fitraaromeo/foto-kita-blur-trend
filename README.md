@@ -17,7 +17,11 @@ Proyek ini adalah implementasi Python yang mendeteksi pose tangan **Peace Sign (
 ## 🛠️ Prasyarat Sistem
 
 Sebelum memulai, pastikan perangkat Anda memenuhi persyaratan berikut:
-- **Python**: Versi `3.8`, `3.9`, `3.10`, atau `3.11` (Sangat disarankan karena MediaPipe memiliki kompatibilitas terbaik pada versi ini).
+- **Python**: Versi `3.8` hingga `3.11` (Proyek ini dikembangkan dan berjalan stabil menggunakan Python `3.11.7`).
+- **Versi Pustaka Utama**:
+  - `opencv-python==5.0.0.93`
+  - `mediapipe==0.10.14`
+  - `numpy==2.4.6`
 - **Webcam**: Webcam bawaan laptop atau kamera eksternal USB.
 
 ---
@@ -29,7 +33,7 @@ Ikuti langkah-langkah di bawah ini untuk memasang dan menjalankan program di kom
 ### 1. Persiapan Folder / Kloning Repository
 Pastikan Anda berada di direktori proyek ini pada Terminal atau Command Prompt (CMD):
 ```bash
-cd "d:\Projects\Foto Kita Blur Trend"
+cd foto-kita-blur-trend
 ```
 
 ### 2. Membuat Virtual Environment (Disarankan)
